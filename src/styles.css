@@ -16,7 +16,7 @@ body {
   width: 100%;
   max-width: 480px;
   background: #fff;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 4px 16px rgb(0 0 0 / 12%);
 }
 
 .todo h1 {
@@ -27,12 +27,12 @@ body {
   border-bottom: 1px solid #ddd;
 }
 
-.todo__form {
+.todo-form {
   display: flex;
   border-bottom: 1px solid #ddd;
 }
 
-.todo__form input {
+.todo-form input {
   flex: 1;
   padding: 0.9rem 1.25rem;
   border: 0;
@@ -41,7 +41,7 @@ body {
   outline: none;
 }
 
-.todo__form button {
+.todo-form button {
   border: 0;
   background: none;
   padding: 0 1.25rem;
@@ -50,13 +50,13 @@ body {
   cursor: pointer;
 }
 
-.todo__list {
+.todo-list {
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
-.todo__item {
+.todo-item {
   display: flex;
   align-items: center;
   gap: 0.75rem;
@@ -65,23 +65,26 @@ body {
   background: #fff;
 }
 
-.todo__item.completed .todo__text {
+.todo-text {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.todo-item.completed .todo-text {
   text-decoration: line-through;
   color: #aaa;
 }
 
-.todo__item.dragging { opacity: 0.4; }
-.todo__item.drag-over { border-top: 2px solid #4a90e2; }
+.todo-item.dragging { opacity: 0.4; }
+.todo-item.drag-over { border-top: 2px solid #4a90e2; }
 
-.todo__text { flex: 1; word-break: break-word; }
-
-.todo__handle {
+.todo-handle {
   cursor: grab;
   color: #bbb;
   user-select: none;
 }
 
-.todo__delete {
+.todo-delete {
   border: 0;
   background: none;
   color: #c0392b;
@@ -89,7 +92,7 @@ body {
   cursor: pointer;
 }
 
-.todo__clear {
+.todo-clear {
   width: 100%;
   padding: 1rem;
   border: 0;
@@ -99,4 +102,4 @@ body {
   cursor: pointer;
 }
 
-.todo__clear:hover { background: #eaeaea; }
+.todo-clear:hover { background: #eaeaea; }

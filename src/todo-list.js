@@ -46,11 +46,11 @@ class TodoList {
     this.listEl.innerHTML = '';
     this.tasks.forEach((task, index) => {
       const li = document.createElement('li');
-      li.className = `todo__item${task.completed ? ' completed' : ''}`;
+      li.className = `todo-item${task.completed ? ' completed' : ''}`;
       li.draggable = true;
 
       const handle = document.createElement('span');
-      handle.className = 'todo__handle';
+      handle.className = 'todo-handle';
       handle.textContent = '\u22EE\u22EE';
 
       const checkbox = document.createElement('input');
@@ -59,11 +59,11 @@ class TodoList {
       checkbox.addEventListener('change', () => this.toggle(index));
 
       const text = document.createElement('span');
-      text.className = 'todo__text';
+      text.className = 'todo-text';
       text.textContent = task.description;
 
       const del = document.createElement('button');
-      del.className = 'todo__delete';
+      del.className = 'todo-delete';
       del.type = 'button';
       del.setAttribute('aria-label', 'Remove task');
       del.textContent = '\u2715';
