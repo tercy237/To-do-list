@@ -8,7 +8,7 @@
     "build": "webpack --mode production",
     "lint": "npm run lint:js && npm run lint:css",
     "lint:js": "eslint .",
-    "lint:css": "stylelint \"scr/**/*.css\""
+    "lint:css": "stylelint \"src/**/*.css\""
   },
   "repository": {
     "type": "git",
