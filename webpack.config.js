@@ -52,5 +52,5 @@ module.exports = (env, argv) => {
       hot: true,
       historyApiFallback: true,   // needed for single-page apps with routing
     },
-  };
+      };
 };
